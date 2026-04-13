@@ -1,7 +1,5 @@
 # clArIty — AI Health Intelligence Platform
 
-![Header Image](https://raw.githubusercontent.com/chopra-yuvraj/clarity-health/main/public/banner.png)
-
 ## Why clArIty?
 While developing deep learning models like the **Thoracic Pathology Detector** and researching dynamic medical triage algorithms as a B.Tech CSE student at **VIT** and B.S. Data Science student at **IIT Madras**, I realized that interpreting complex health data is a major barrier for the general public.
 
