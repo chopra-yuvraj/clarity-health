@@ -414,7 +414,7 @@ const ClarityApp: React.FC = () => {
 
       {/* ══════ FOOTER ══════ */}
       <footer className="py-6 text-center text-slate-600 text-sm border-t border-white/5 bg-white/[0.01] relative z-10">
-        <p>&copy; {new Date().getFullYear()} clArIty. Powered by Google Gemini 3 Pro.</p>
+        <p>&copy; {new Date().getFullYear()} clArIty. Built by Yuvraj Chopra</p>
         <p className="mt-1 text-xs text-slate-700">Not a substitute for professional medical advice.</p>
       </footer>
 
