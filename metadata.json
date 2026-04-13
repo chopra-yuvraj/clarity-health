@@ -1,0 +1,7 @@
+{
+  "name": "clArIty",
+  "description": "AI-powered health intelligence platform analyzing symptoms, reports, and prescriptions using Gemini 3 Pro.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
